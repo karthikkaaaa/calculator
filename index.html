@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator">
+        <div class="header">
+            <span class="brand">귀여운 계산기 🌸</span> <!-- "Cute Calculator" in Korean -->
+        </div>
+        <div class="display" id="display-container">
+            <div class="previous-operand" id="previous-operand"></div>
+            <div class="current-operand" id="current-operand">0</div>
+        </div>
+        <div class="buttons">
+            <!-- Scientific Row 1 -->
+            <button class="btn sci" data-action="sin">sin</button>
+            <button class="btn sci" data-action="cos">cos</button>
+            <button class="btn sci" data-action="tan">tan</button>
+            <button class="btn sci" data-action="sqrt">√</button>
+            
+            <!-- Scientific Row 2 -->
+            <button class="btn sci" data-action="log">log</button>
+            <button class="btn sci" data-action="ln">ln</button>
+            <button class="btn sci" data-action="pi">π</button>
+            <button class="btn sci" data-action="power">xʸ</button>
+
+            <!-- Basic Row 1 -->
+            <button class="btn action clear" data-action="clear">AC</button>
+            <button class="btn action delete" data-action="delete">DEL</button>
+            <button class="btn operator" data-action="percent">%</button>
+            <button class="btn operator" data-action="divide">÷</button>
+            
+            <!-- Numbers & Operators -->
+            <button class="btn number color-1" data-number="7">7</button>
+            <button class="btn number color-2" data-number="8">8</button>
+            <button class="btn number color-3" data-number="9">9</button>
+            <button class="btn operator" data-action="multiply">×</button>
+            
+            <button class="btn number color-4" data-number="4">4</button>
+            <button class="btn number color-5" data-number="5">5</button>
+            <button class="btn number color-6" data-number="6">6</button>
+            <button class="btn operator" data-action="subtract">-</button>
+            
+            <button class="btn number color-7" data-number="1">1</button>
+            <button class="btn number color-8" data-number="2">2</button>
+            <button class="btn number color-9" data-number="3">3</button>
+            <button class="btn operator" data-action="add">+</button>
+            
+            <button class="btn number zero color-0" data-number="0">0</button>
+            <button class="btn number dot color-dot" data-number=".">.</button>
+            <button class="btn operator equals" data-action="calculate">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
